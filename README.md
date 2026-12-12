@@ -47,8 +47,8 @@ Linux isn't just an operating system to me. It's a playground for curiosity, cus
 
 <img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
 <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
-<img src="https://img.shields.io/badge/Xorg-111827?style=for-the-badge&logo=linux&logoColor=white" alt="Xorg" />
-<img src="https://img.shields.io/badge/i3-111827?style=for-the-badge&logo=i3&logoColor=white" alt="i3 window manager" />
+<img src="https://img.shields.io/badge/Xorg-111827?style=for-the-badge&logo=xdotorg&logoColor=white" alt="X.Org logo" />
+<img src="https://img.shields.io/badge/i3-111827?style=for-the-badge&logo=i3&logoColor=52C0FF" alt="i3 window manager logo" />
 <img src="https://img.shields.io/badge/Hyprland-111827?style=for-the-badge&logo=hyprland&logoColor=58E1FF" alt="Hyprland" />
 <img src="https://img.shields.io/badge/Wayland-111827?style=for-the-badge&logo=wayland&logoColor=FFBC00" alt="Wayland" />
 <img src="https://img.shields.io/badge/Zsh-111827?style=for-the-badge&logo=zsh&logoColor=white" alt="Zsh" />
