@@ -4,9 +4,11 @@
 
 <div align="center">
 
-### **PATIENCE IS VIRTUE.**
+## **PATIENCE IS VIRTUE.**
 
-[PROFILE](https://github.com/irahax) &nbsp;·&nbsp; **PERCENT LINUX**
+<img src="https://img.shields.io/badge/IDENTITY-RXH-315BFF?style=for-the-badge&labelColor=080A10" alt="Identity RXH" />
+<img src="https://img.shields.io/badge/FOCUS-SYSTEMS-315BFF?style=for-the-badge&labelColor=080A10" alt="Systems" />
+<img src="https://img.shields.io/badge/OPEN_SOURCE-YES-315BFF?style=for-the-badge&labelColor=080A10" alt="Open source" />
 
 **Independent developer · Learning by building**
 
@@ -22,37 +24,52 @@ I prefer understanding the foundations over memorizing commands. I build, experi
 
 ### 01 / CURRENT PROJECT
 
-<table>
-  <tr>
-    <td width="72">
-      <img src="https://img.shields.io/badge/%25-1746FF?style=for-the-badge&labelColor=080A10" alt="Percent" />
-    </td>
-    <td>
-      <strong>Percent Linux</strong><br/>
-      A Debian-based Linux distribution in development.<br/>
-      <sub>System foundation · Desktop experience · Project ecosystem</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-### 02 / AREAS OF INTEREST
+<img src="https://img.shields.io/badge/PERCENT_LINUX-IN_DEVELOPMENT-315BFF?style=for-the-badge&labelColor=080A10&logo=linux&logoColor=white" alt="Percent Linux in development" />
 
-<p>
-  <img src="https://img.shields.io/badge/LINUX-111827?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/OPERATING_SYSTEMS-111827?style=flat-square&logo=debian&logoColor=white" alt="Operating systems" />
-  <img src="https://img.shields.io/badge/OPEN_SOURCE-111827?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open source" />
+**A Debian-based Linux distribution.**
+
+<img src="https://img.shields.io/badge/DEBIAN-BASE-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian base" />
+<img src="https://img.shields.io/badge/AQUA-PACKAGE_MANAGER-315BFF?style=flat-square&logo=linux&logoColor=white" alt="Aqua package manager" />
+<img src="https://img.shields.io/badge/Patience_is_virtue-CORE_PRINCIPLE-315BFF?style=flat-square&labelColor=080A10" alt="Patience is virtue" />
+
+</div>
+
+### 02 / SYSTEMS & ENVIRONMENT
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
+  <img src="https://img.shields.io/badge/Hyprland-111827?style=for-the-badge&logo=hyprland&logoColor=58E1FF" alt="Hyprland" />
+  <img src="https://img.shields.io/badge/KDE_Plasma-111827?style=for-the-badge&logo=kde&logoColor=1D99F3" alt="KDE Plasma" />
+  <img src="https://img.shields.io/badge/Zsh-111827?style=for-the-badge&logo=zsh&logoColor=white" alt="Zsh" />
+  <img src="https://img.shields.io/badge/Wayland-111827?style=for-the-badge&logo=wayland&logoColor=FFBC00" alt="Wayland" />
 </p>
 
-### 03 / TOOLBOX
+### 03 / TOOLS & WORKFLOW
 
-<p>
-  <img src="https://img.shields.io/badge/Debian-0B1020?style=flat-square&logo=debian&logoColor=%23A81D33" alt="Debian" />
-  <img src="https://img.shields.io/badge/Git-0B1020?style=flat-square&logo=git&logoColor=%23F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0B1020?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Linux-0B1020?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/APT-111827?style=for-the-badge&logo=debian&logoColor=A81D33" alt="APT" />
+  <img src="https://img.shields.io/badge/DPKG-111827?style=for-the-badge&logo=debian&logoColor=A81D33" alt="DPKG" />
+  <img src="https://img.shields.io/badge/Terminal-111827?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Terminal" />
+  <img src="https://img.shields.io/badge/Markdown-111827?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
 </p>
 
-### 04 / PRINCIPLES
+### 04 / AREAS OF INTEREST
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Operating_Systems-315BFF?style=flat-square&labelColor=080A10" alt="Operating systems" />
+  <img src="https://img.shields.io/badge/Systems_Programming-315BFF?style=flat-square&labelColor=080A10" alt="Systems programming" />
+  <img src="https://img.shields.io/badge/Linux_Internals-315BFF?style=flat-square&labelColor=080A10" alt="Linux internals" />
+  <img src="https://img.shields.io/badge/Open_Source-315BFF?style=flat-square&labelColor=080A10" alt="Open source" />
+  <img src="https://img.shields.io/badge/Desktop_Engineering-315BFF?style=flat-square&labelColor=080A10" alt="Desktop engineering" />
+  <img src="https://img.shields.io/badge/Software_Engineering-315BFF?style=flat-square&labelColor=080A10" alt="Software engineering" />
+</p>
+
+### 05 / PRINCIPLES
 
 - **Understand the system.** Don’t stop at the command.
 - **Build with intent.** Every detail should have a reason.
@@ -63,7 +80,9 @@ I prefer understanding the foundations over memorizing commands. I build, experi
 
 <div align="center">
 
-**RXH.**
+<img src="https://img.shields.io/badge/RXH.-IDENTITY-315BFF?style=for-the-badge&labelColor=080A10" alt="RXH identity" />
+
+**PATIENCE IS VIRTUE.**
 
 <sub>DESIGNED WITH INTENT · BUILT WITH PATIENCE</sub>
 
