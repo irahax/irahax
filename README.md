@@ -1,71 +1,68 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/irahax/irahax/main/assets/rxh-banner.svg" alt="RXH — Systems, Linux, Software" width="100%" />
+</div>
 
-# RXH
+<div align="center">
 
-### SYSTEMS · LINUX · SOFTWARE
+[GitHub](https://github.com/irahax) &nbsp;·&nbsp; [Percent Linux](https://github.com/irahax)
 
-**Building things from the foundations up.**
-
-<br/>
-
-<img src="https://img.shields.io/badge/Patience_is_virtue-1645FF?style=for-the-badge&labelColor=080A12" alt="Patience is virtue" />
-
-<br/><br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-irahax-080A12?style=flat-square&logo=github&logoColor=white)](https://github.com/irahax)
-[![Linux](https://img.shields.io/badge/Linux-080A12?style=flat-square&logo=linux&logoColor=white)](https://kernel.org/)
-[![Debian](https://img.shields.io/badge/Debian-080A12?style=flat-square&logo=debian&logoColor=%23A81D33)](https://www.debian.org/)
+**Independent developer · Learning by building**
 
 </div>
 
 ---
 
-## 01 / PROFILE
+### 00 / MANIFESTO
 
-Independent learner. Interested in how computers work beneath the surface — operating systems, Linux, software, and the engineering behind them.
+I’m interested in the layers beneath the interface: how operating systems work, how software is put together, and how thoughtful engineering turns ideas into useful systems.
 
-I learn by exploring, building, breaking things safely, and understanding why they work.
+I prefer understanding the foundations over memorizing commands. I build, experiment, document, and improve one step at a time.
 
-## 02 / WORKING ON
+### 01 / CURRENT PROJECT
 
-### Percent Linux
+<table>
+  <tr>
+    <td width="72">
+      <img src="https://img.shields.io/badge/%25-1746FF?style=for-the-badge&labelColor=080A10" alt="Percent" />
+    </td>
+    <td>
+      <strong><a href="https://github.com/irahax">Percent Linux</a></strong><br/>
+      A Debian-based Linux distribution in development.<br/>
+      <sub>System foundation · Desktop experience · Project ecosystem</sub>
+    </td>
+  </tr>
+</table>
 
-A Debian-based Linux distribution in development.
-
-Focused on a solid system foundation, a distinctive desktop experience, and an ecosystem built with care.
-
-> **Patience is virtue.**
-
-## 03 / INTERESTS
-
-- Linux and operating systems
-- Systems programming
-- Software engineering
-- Open-source projects
-- Desktop environments and user experience
-
-## 04 / TOOLKIT
+### 02 / AREAS OF INTEREST
 
 <p>
-  <img src="https://img.shields.io/badge/Debian-11131B?style=flat-square&logo=debian&logoColor=%23A81D33" alt="Debian" />
-  <img src="https://img.shields.io/badge/Linux-11131B?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-11131B?style=flat-square&logo=git&logoColor=%23F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-11131B?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/LINUX-111827?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/OPERATING_SYSTEMS-111827?style=flat-square&logo=debian&logoColor=white" alt="Operating systems" />
+  <img src="https://img.shields.io/badge/OPEN_SOURCE-111827?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open source" />
 </p>
 
-## 05 / PRINCIPLES
+### 03 / TOOLBOX
 
-- Understand the system, not just the command.
-- Build with intention.
-- Prefer fundamentals over shortcuts.
-- Keep the work honest. Keep improving.
+<p>
+  <img src="https://img.shields.io/badge/Debian-0B1020?style=flat-square&logo=debian&logoColor=%23A81D33" alt="Debian" />
+  <img src="https://img.shields.io/badge/Git-0B1020?style=flat-square&logo=git&logoColor=%23F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0B1020?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Linux-0B1020?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+</p>
+
+### 04 / PRINCIPLES
+
+- **Understand the system.** Don’t stop at the command.
+- **Build with intent.** Every detail should have a reason.
+- **Respect the fundamentals.** Strong systems start underneath.
+- **Stay curious.** Progress is a practice, not a finish line.
 
 ---
 
 <div align="center">
 
-**RXH** · irahax
+**PATIENCE IS VIRTUE.**
 
-<sub>DESIGNED WITH INTENT · BUILT WITH PATIENCE</sub>
+<sub>RXH. &nbsp; / &nbsp; IRahax &nbsp; / &nbsp; 2026</sub>
 
 </div>
