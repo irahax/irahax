@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#26334D" stroke-width="1" opacity=".42"/></pattern>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#7892FF" opacity=".5"/></pattern>
+    <linearGradient id="glow" x1="0" x2="1"><stop offset="0" stop-color="#1746FF" stop-opacity=".34"/><stop offset="1" stop-color="#1746FF" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="#080A10"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <rect x="0" y="0" width="620" height="360" fill="url(#glow)"/>
+  <path d="M0 292H1200" stroke="#2948B8" opacity=".65"/>
+  <path d="M870 0L1200 330M960 0L1200 240" stroke="#1D2D58" stroke-width="1"/>
+  <rect x="865" y="34" width="280" height="280" fill="url(#dots)" opacity=".55"/>
+  <path d="M858 34H1145V321" fill="none" stroke="#315BFF" stroke-width="2"/>
+  <text x="76" y="78" fill="#8EA5FF" font-family="monospace" font-size="15" letter-spacing="5">INDEPENDENT DEVELOPER / 001</text>
+  <text x="68" y="218" fill="#F4F6FC" font-family="Arial, Helvetica, sans-serif" font-size="148" font-weight="800" letter-spacing="-10">RXH<span fill="#315BFF">.</span></text>
+  <text x="78" y="263" fill="#AEB8D0" font-family="monospace" font-size="18" letter-spacing="4">SYSTEMS  /  LINUX  /  SOFTWARE</text>
+  <text x="78" y="326" fill="#6F7B96" font-family="monospace" font-size="12" letter-spacing="2">PATIENCE IS VIRTUE.</text>
+  <text x="1118" y="290" text-anchor="end" fill="#6F8AFF" font-family="monospace" font-size="12">RXH—SYS</text>
+</svg>
