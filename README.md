@@ -1,10 +1,12 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/irahax/irahax/main/assets/rxh-banner.svg" alt="RXH — Systems, Linux, Software" width="100%" />
+  <img src="https://raw.githubusercontent.com/irahax/irahax/main/assets/rxh-banner.svg" alt="RXH — Patience is virtue" width="100%" />
 </div>
 
 <div align="center">
 
-[GitHub](https://github.com/irahax) &nbsp;·&nbsp; **Percent Linux**
+### **PATIENCE IS VIRTUE.**
+
+[PROFILE](https://github.com/irahax) &nbsp;·&nbsp; **PERCENT LINUX**
 
 **Independent developer · Learning by building**
 
@@ -61,8 +63,8 @@ I prefer understanding the foundations over memorizing commands. I build, experi
 
 <div align="center">
 
-**PATIENCE IS VIRTUE.**
+**RXH.**
 
-<sub>RXH. &nbsp; / &nbsp; irahax &nbsp; / &nbsp; 2026</sub>
+<sub>DESIGNED WITH INTENT · BUILT WITH PATIENCE</sub>
 
 </div>
