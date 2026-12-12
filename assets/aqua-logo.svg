@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" shape-rendering="crispEdges">
+  <rect width="1000" height="420" rx="8" fill="#A18AF4"/>
+  <!-- pixel-art open package -->
+  <g>
+    <path d="M92 235h42v-20h35v-18h40v-18h42v-18h38v20h-18v25h-35v20h-35v18h-35v18h-39v-10h-35z" fill="#C9944B"/>
+    <path d="M118 245h285v125H118z" fill="#B9823C"/>
+    <path d="M118 245h285v24H118z" fill="#D6A45E"/>
+    <path d="M403 245l65-34v125l-65 34z" fill="#8C5D2F"/>
+    <path d="M118 245l-48-28 25-18 83 21 24 25z" fill="#D8A45D"/>
+    <path d="M403 245l65-34-77-16-48 24z" fill="#E0B16A"/>
+    <path d="M118 245l-24-20 90 4 62 8-20 20z" fill="#C9944B"/>
+    <path d="M258 222l63-39 61 10-48 36z" fill="#E3B66F"/>
+    <path d="M144 267h8v88h-8zM388 263h8v95h-8z" fill="#A16D35"/>
+  </g>
+  <!-- aqua pixel cat -->
+  <g>
+    <path d="M205 176v-43h22v-23h22v23h42v-23h22v23h22v66h-22v22h-86v-22h-22z" fill="#F6A9E9"/>
+    <path d="M227 176h22v22h-22zM291 176h22v22h-22z" fill="#141044"/>
+    <path d="M249 198h42v18h-42z" fill="#6726C9"/>
+    <path d="M205 155h-22v43h22v22h22v-22h-22z" fill="#F6A9E9"/>
+    <path d="M183 155h-22v22h22zM313 133h22v22h-22z" fill="#45C8F5"/>
+    <path d="M227 216h22v18h-22zM291 216h22v18h-22z" fill="#45C8F5"/>
+    <path d="M183 198h22v22h-22zM313 198h22v22h-22z" fill="#F6A9E9"/>
+  </g>
+  <!-- pixel-style AQUA wordmark -->
+  <g fill="#140B43">
+    <path d="M560 270v-100h22v-22h22v22h22v100h-22v-22h-22v22zm22-44h22v-34h-22z"/>
+    <path d="M650 170h22v-22h44v22h22v78h-22v22h-44v-22h-22zm22 22v56h44v-56z"/>
+    <path d="M760 148h22v100h44v-100h22v122h-22v22h-44v-22h-22z"/>
+    <path d="M870 270v-100h22v-22h22v22h22v100h-22v-22h-22v22zm22-44h22v-34h-22z"/>
+  </g>
+  <path d="M0 396h1000" stroke="#7B65D4" stroke-width="2" opacity=".45"/>
+</svg>
