@@ -35,7 +35,8 @@ Linux isn't just an operating system to me. It's a playground for curiosity, cus
 | Favourite corner | Why it has my attention |
 |:--|:--|
 | **Debian** | A solid, thoughtful base. Stability has its own kind of beauty. |
-| **KDE Plasma** | Customization, control, and a desktop that feels like mine. |
+| **Xorg** | The classic X11 display server and a part of Linux desktop history I enjoy exploring. |
+| **i3** | A lightweight, keyboard-driven window manager with a clean, deliberate workflow. |
 | **Hyprland** | The freedom of Wayland and the joy of building a workflow. |
 | **GRUB** | Boot screens, system startup, and that unmistakable *Welcome to GRUB*. |
 | **Zsh & the terminal** | A keyboard-first workflow with room for personality. |
@@ -46,7 +47,8 @@ Linux isn't just an operating system to me. It's a playground for curiosity, cus
 
 <img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
 <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
-<img src="https://img.shields.io/badge/KDE_Plasma-111827?style=for-the-badge&logo=kde&logoColor=1D99F3" alt="KDE Plasma" />
+<img src="https://img.shields.io/badge/Xorg-111827?style=for-the-badge&logo=linux&logoColor=white" alt="Xorg" />
+<img src="https://img.shields.io/badge/i3-111827?style=for-the-badge&logo=i3&logoColor=white" alt="i3 window manager" />
 <img src="https://img.shields.io/badge/Hyprland-111827?style=for-the-badge&logo=hyprland&logoColor=58E1FF" alt="Hyprland" />
 <img src="https://img.shields.io/badge/Wayland-111827?style=for-the-badge&logo=wayland&logoColor=FFBC00" alt="Wayland" />
 <img src="https://img.shields.io/badge/Zsh-111827?style=for-the-badge&logo=zsh&logoColor=white" alt="Zsh" />
@@ -58,7 +60,7 @@ Linux isn't just an operating system to me. It's a playground for curiosity, cus
 <details>
 <summary><b>My Linux hot takes (click to expand)</b></summary>
 
-- KDE Plasma deserves more love.
+- A lightweight window manager can make a desktop feel wonderfully focused.
 - A clean terminal setup is a tiny form of art.
 - Knowing what happens underneath the GUI makes the GUI more interesting.
 - A good boot experience matters. Yes, GRUB counts.
@@ -122,8 +124,8 @@ A few things that make the human behind the commits.
             ( o.o )     IRAHAX@GITHUB
              > ^ <      ----------------
                         OS: Curiosity Linux
-                        DE: KDE Plasma
-                        WM: Hyprland
+                        Display Server: Xorg
+                        WM: i3 / Hyprland
                         Shell: Zsh
                         Package Manager: Aqua
                         Coffee: Caramel Macchiato
