@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[GitHub](https://github.com/irahax) &nbsp;·&nbsp; [Percent Linux](https://github.com/irahax)
+[GitHub](https://github.com/irahax) &nbsp;·&nbsp; **Percent Linux**
 
 **Independent developer · Learning by building**
 
@@ -26,7 +26,7 @@ I prefer understanding the foundations over memorizing commands. I build, experi
       <img src="https://img.shields.io/badge/%25-1746FF?style=for-the-badge&labelColor=080A10" alt="Percent" />
     </td>
     <td>
-      <strong><a href="https://github.com/irahax">Percent Linux</a></strong><br/>
+      <strong>Percent Linux</strong><br/>
       A Debian-based Linux distribution in development.<br/>
       <sub>System foundation · Desktop experience · Project ecosystem</sub>
     </td>
@@ -63,6 +63,6 @@ I prefer understanding the foundations over memorizing commands. I build, experi
 
 **PATIENCE IS VIRTUE.**
 
-<sub>RXH. &nbsp; / &nbsp; IRahax &nbsp; / &nbsp; 2026</sub>
+<sub>RXH. &nbsp; / &nbsp; irahax &nbsp; / &nbsp; 2026</sub>
 
 </div>
