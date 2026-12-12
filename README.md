@@ -95,6 +95,14 @@ The goal is to create a polished system with its own identity, useful tools, doc
 
 ### <img src="https://img.shields.io/badge/02-AQUA-315BFF?style=flat-square&labelColor=080A10" alt="Aqua" />
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/irahax/irahax/main/assets/aqua-logo.svg" alt="Aqua package manager logo" width="300" />
+
+<img src="https://img.shields.io/badge/AQUA-PACKAGE_MANAGER-315BFF?style=for-the-badge&labelColor=140B43" alt="Aqua package manager" />
+
+</div>
+
 A package manager project focused on making package operations feel clear, approachable, and polished — while relying on Debian's package ecosystem underneath.
 
 ##  The toolbox
