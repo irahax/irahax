@@ -11,9 +11,9 @@
   <path d="M870 0L1200 330M960 0L1200 240" stroke="#1D2D58" stroke-width="1"/>
   <rect x="865" y="34" width="280" height="280" fill="url(#dots)" opacity=".55"/>
   <path d="M858 34H1145V321" fill="none" stroke="#315BFF" stroke-width="2"/>
-  <text x="76" y="62" fill="#8EA5FF" font-family="monospace" font-size="15" letter-spacing="5">RXH / INDEPENDENT DEVELOPER</text>
-  <text x="68" y="202" fill="#F4F6FC" font-family="Arial, Helvetica, sans-serif" font-size="148" font-weight="800" letter-spacing="-10">RXH<span fill="#315BFF">.</span></text>
+  <text x="76" y="62" fill="#8EA5FF" font-family="monospace" font-size="15" letter-spacing="5">IRAHAX / INDEPENDENT DEVELOPER</text>
+  <text x="68" y="202" fill="#F4F6FC" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="-5">IrahaX<tspan fill="#315BFF">.</tspan></text>
   <text x="78" y="264" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" letter-spacing="1">PATIENCE IS VIRTUE.</text>
   <text x="80" y="302" fill="#AEB8D0" font-family="monospace" font-size="15" letter-spacing="4">SYSTEMS  /  LINUX  /  SOFTWARE</text>
-  <text x="1118" y="290" text-anchor="end" fill="#6F8AFF" font-family="monospace" font-size="12">RXH—SYS</text>
+  <text x="1118" y="290" text-anchor="end" fill="#6F8AFF" font-family="monospace" font-size="12">IRAHAX—SYS</text>
 </svg>
