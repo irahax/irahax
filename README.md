@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/irahax/irahax/main/assets/rxh-banner.svg" alt="RXH — Patience is virtue" width="100%" />
+  <img src="https://raw.githubusercontent.com/irahax/irahax/main/assets/irahax-banner.svg" alt="IrahaX — Patience is virtue" width="100%" />
 </div>
 
 <div align="center">
