@@ -72,6 +72,14 @@ Linux isn't just an operating system to me. It's a playground for curiosity, cus
 
 ### <img src="https://img.shields.io/badge/01-PERCENT_LINUX-315BFF?style=flat-square&labelColor=080A10" alt="Percent Linux" />
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/irahax/irahax/main/assets/percent-linux-mark.svg" alt="Percent Linux logo" width="220" />
+
+<img src="https://img.shields.io/badge/PERCENT_LINUX-OUR_PROJECT-315BFF?style=for-the-badge&labelColor=080A10" alt="Percent Linux project" />
+
+</div>
+
 A Debian-based Linux distribution, built step by step.
 
 The goal is to create a polished system with its own identity, useful tools, documentation, and a community that values learning and contributing.
