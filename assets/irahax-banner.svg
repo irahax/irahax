@@ -1,19 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#26334D" stroke-width="1" opacity=".42"/></pattern>
-    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#7892FF" opacity=".5"/></pattern>
-    <linearGradient id="glow" x1="0" x2="1"><stop offset="0" stop-color="#1746FF" stop-opacity=".38"/><stop offset="1" stop-color="#1746FF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1f1f1"/>
+      <stop offset="1" stop-color="#bcbcbc"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#252525"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f4f4f4"/>
+      <stop offset="1" stop-color="#bdbdbd"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
   </defs>
-  <rect width="1200" height="360" fill="#080A10"/>
-  <rect width="1200" height="360" fill="url(#grid)"/>
-  <rect x="0" y="0" width="700" height="360" fill="url(#glow)"/>
-  <path d="M0 330H1200" stroke="#2948B8" opacity=".65"/>
-  <path d="M870 0L1200 330M960 0L1200 240" stroke="#1D2D58" stroke-width="1"/>
-  <rect x="865" y="34" width="280" height="280" fill="url(#dots)" opacity=".55"/>
-  <path d="M858 34H1145V321" fill="none" stroke="#315BFF" stroke-width="2"/>
-  <text x="76" y="62" fill="#8EA5FF" font-family="monospace" font-size="15" letter-spacing="5">IRAHAX / INDEPENDENT DEVELOPER</text>
-  <text x="68" y="202" fill="#F4F6FC" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="-5">IrahaX<tspan fill="#315BFF">.</tspan></text>
-  <text x="78" y="264" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" letter-spacing="1">PATIENCE IS VIRTUE.</text>
-  <text x="80" y="302" fill="#AEB8D0" font-family="monospace" font-size="15" letter-spacing="4">SYSTEMS  /  LINUX  /  SOFTWARE</text>
-  <text x="1118" y="290" text-anchor="end" fill="#6F8AFF" font-family="monospace" font-size="12">IRAHAX—SYS</text>
+  <rect width="1200" height="360" fill="url(#sky)"/>
+  <ellipse cx="600" cy="205" rx="540" ry="80" fill="#fff" opacity=".18" filter="url(#soft)"/>
+  <path d="M0 222 C95 215 122 170 205 185 C280 200 310 239 405 235 C485 231 505 198 565 205 C645 215 665 238 745 228 C835 216 850 205 925 225 C1015 250 1095 224 1200 205 L1200 360 L0 360Z" fill="#171717"/>
+  <path d="M0 260 C115 250 180 220 255 232 C335 246 380 272 475 267 C565 262 600 238 690 247 C790 258 815 285 910 272 C1020 257 1090 245 1200 252 L1200 360 L0 360Z" fill="#090909"/>
+  <path d="M510 360 C570 328 635 310 680 289 C724 268 700 258 660 253 C720 249 785 260 790 278 C795 299 730 321 700 360Z" fill="url(#river)"/>
+  <path d="M0 330 C180 310 270 328 410 315 C520 305 570 290 650 295 C565 320 530 340 500 360H0Z" fill="#030303" opacity=".75"/>
+  <path d="M770 360 C850 320 940 306 1030 300 C1100 296 1155 306 1200 295 L1200 360Z" fill="#030303" opacity=".85"/>
+  <text x="600" y="102" text-anchor="middle" fill="#333" font-family="monospace" font-size="32" letter-spacing="1">Welcome to IrahaX's GitHub</text>
+  <text x="600" y="145" text-anchor="middle" fill="#444" font-family="monospace" font-size="30">&lt;/&gt;</text>
+  <path d="M0 359H1200" stroke="#777" stroke-width="1"/>
 </svg>
