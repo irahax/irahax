@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme-banner.jpg" width="100%" alt="IrahaX banner" />
+<img src="assets/irahax-banner-1280x720.jpg" width="100%" alt="IrahaX banner" />
 
 <br/>
 
