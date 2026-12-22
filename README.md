@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme-banner.jpg" width="100%" alt="Welcome to IrahaX's GitHub" />
+<img src="assets/readme-banner.jpg" width="100%" alt="IrahaX banner" />
 
 <br/>
 
@@ -83,6 +83,8 @@ Operating Systems · Linux Internals · Init Systems · System Software
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=irahax&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="IrahaX contribution graph" />
+<a href="https://github.com/irahax#gh-dark-mode-only">
+<img src="https://github.pumbas.net/api/contributions/irahax?colour=FFFFFF&amp;bgColour=000000&amp;dotColour=FFFFFF&amp;days=365" width="100%" alt="IrahaX GitHub contribution graph" />
+</a>
 
 </div>
