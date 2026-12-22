@@ -53,11 +53,12 @@ Operating Systems · Linux Internals · Init Systems · System Software
 <img src="https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
 <img src="https://img.shields.io/badge/DEBIAN-000000?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
 <img src="https://img.shields.io/badge/WAYLAND-000000?style=for-the-badge&logo=wayland&logoColor=white" alt="Wayland" />
-<img src="https://img.shields.io/badge/XORG-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Xorg" />
+<img src="https://img.shields.io/badge/XORG-000000?style=for-the-badge&logo=xdotorg&logoColor=white" alt="X.Org" />
 <img src="https://img.shields.io/badge/HYPRLAND-000000?style=for-the-badge&logo=hyprland&logoColor=white" alt="Hyprland" />
 <img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/GO-000000?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
 <img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/SHELL-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
 
@@ -82,6 +83,6 @@ Operating Systems · Linux Internals · Init Systems · System Software
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=irahax&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=false&custom_title=IrahaX%27s%20Contribution%20Graph" width="100%" alt="IrahaX contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=irahax&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="IrahaX contribution graph" />
 
 </div>
