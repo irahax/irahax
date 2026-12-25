@@ -46,12 +46,6 @@ Operating Systems · Linux Internals · Init Systems · System Software
 
 ---
 
-## Highlights
-
-- **Pro**
-
----
-
 <div align="center">
 
 ## ⚙ Technologies
