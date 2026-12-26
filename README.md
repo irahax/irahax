@@ -84,7 +84,7 @@ Operating Systems · Linux Internals · Init Systems · System Software
 <br/>
 
 <a href="https://github.com/irahax#gh-dark-mode-only">
-<img src="https://github.pumbas.net/api/contributions/irahax?colour=FFFFFF&amp;bgColour=000000&amp;dotColour=FFFFFF&amp;days=365" width="88%" alt="IrahaX GitHub contribution graph" />
+<img src="https://github.pumbas.net/api/contributions/irahax?colour=FFFFFF&amp;bgColour=000000&amp;dotColour=FFFFFF&amp;days=90" width="100%" alt="IrahaX GitHub contribution graph" />
 </a>
 
 </div>
