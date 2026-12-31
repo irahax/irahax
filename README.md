@@ -2,38 +2,34 @@
 
 <img src="assets/irahax-banner-1280x720.jpg" width="100%" alt="IrahaX banner" />
 
-<br/>
+<h1>IrahaX</h1>
+
+<p><strong>Systems engineering, Linux internals and system software.</strong></p>
 
 <a href="https://github.com/irahax"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://github.com/irahax/percent-linux"><img src="https://img.shields.io/badge/PERCENT_LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Percent Linux" /></a>
+
+<br/><br/>
+
+<a href="#about">About</a> ·
+<a href="#focus">Focus</a> ·
+<a href="#projects">Projects</a> ·
+<a href="#stack">Stack</a> ·
+<a href="#statistics">Statistics</a>
 
 </div>
 
 ---
 
-<div align="center">
-
-## ♙ About me
-
-</div>
+## About
 
 <table>
 <tr>
 <td width="68%" valign="top">
 
-Hello! I'm **IrahaX**, a student interested in systems engineering, Linux, and software development.
+Hello! I'm **IrahaX**, a student interested in systems engineering, Linux and software development.
 
-I enjoy learning how operating systems work, exploring low-level concepts, and turning ideas into practical projects. My current focus includes Linux internals, init systems, desktop environments, and system software.
-
-<br/>
-
-<div align="center">
-
-**Currently exploring**
-
-Operating Systems · Linux Internals · Init Systems · System Software
-
-</div>
+I enjoy learning how operating systems work, exploring low-level concepts and turning ideas into practical projects.
 
 </td>
 <td width="32%" align="center" valign="middle">
@@ -44,11 +40,32 @@ Operating Systems · Linux Internals · Init Systems · System Software
 </tr>
 </table>
 
----
+## Focus
+
+- **Operating systems**: how they boot, schedule, isolate and talk to hardware.
+- **Linux internals**: the kernel, userspace and everything between them.
+- **Init systems**: what starts a system and keeps it running.
+- **Desktop environments**: compositors, display servers and the shell around them.
+- **System software**: small, practical tools built close to the machine.
+
+## Projects
 
 <div align="center">
 
-## ⚙ Technologies
+<a href="https://github.com/irahax/percent-linux"><img src="https://img.shields.io/badge/PERCENT--LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="percent-linux" /></a>
+<a href="https://github.com/irahax/percent-shell"><img src="https://img.shields.io/badge/PERCENT--SHELL-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="percent-shell" /></a>
+<a href="https://github.com/irahax/Percent-User-Repo"><img src="https://img.shields.io/badge/PERCENT--USER--REPO-000000?style=for-the-badge&logo=git&logoColor=white" alt="Percent-User-Repo" /></a>
+<a href="https://github.com/irahax/Aqua"><img src="https://img.shields.io/badge/AQUA-000000?style=for-the-badge&logo=github&logoColor=white" alt="Aqua" /></a>
+<a href="https://github.com/irahax/Prism"><img src="https://img.shields.io/badge/PRISM-000000?style=for-the-badge&logo=github&logoColor=white" alt="Prism" /></a>
+<a href="https://github.com/irahax/PRW"><img src="https://img.shields.io/badge/PRW-000000?style=for-the-badge&logo=github&logoColor=white" alt="PRW" /></a>
+<a href="https://github.com/irahax/INTIUM"><img src="https://img.shields.io/badge/INTIUM-000000?style=for-the-badge&logo=github&logoColor=white" alt="INTIUM" /></a>
+<a href="https://github.com/irahax/irahax.github.io"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" /></a>
+
+</div>
+
+## Stack
+
+<div align="center">
 
 <img src="https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
 <img src="https://img.shields.io/badge/DEBIAN-000000?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
@@ -64,11 +81,21 @@ Operating Systems · Linux Internals · Init Systems · System Software
 
 </div>
 
----
+<details>
+<summary><b>How the stack fits together</b></summary>
+
+| Layer | Tools |
+|---|---|
+| System | Linux, Debian |
+| Display | Wayland, X.Org, Hyprland |
+| Languages | Go, Rust, Python, Shell |
+| Workflow | Git, GitHub |
+
+</details>
+
+## Statistics
 
 <div align="center">
-
-## ▥ Statistics
 
 <table>
 <tr>
