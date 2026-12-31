@@ -130,10 +130,10 @@ I enjoy learning how operating systems work, exploring low-level concepts and tu
 <table>
 <tr>
 <td>
-<img src="https://github-readme-stats.vercel.app/api?username=irahax&show_icons=true&hide_border=false&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&border_color=30363d" height="175" alt="IrahaX GitHub statistics" />
+<img src="assets/stats-card.svg" height="175" alt="IrahaX GitHub statistics" />
 </td>
 <td>
-<img src="https://streak-stats.demolab.com?user=irahax&hide_border=false&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA&border=30363d" height="175" alt="IrahaX contribution streak" />
+<img src="assets/streak-card.svg" height="175" alt="IrahaX contribution streak" />
 </td>
 </tr>
 </table>
@@ -146,9 +146,7 @@ I enjoy learning how operating systems work, exploring low-level concepts and tu
 
 ## ◌ Contribution
 
-<a href="https://github.com/irahax#gh-dark-mode-only">
-<img src="https://github.pumbas.net/api/contributions/irahax?colour=FFFFFF&amp;bgColour=000000&amp;dotColour=FFFFFF&amp;days=90" width="100%" alt="IrahaX GitHub contribution graph" />
-</a>
+<img src="assets/contribution-graph.svg" width="100%" alt="IrahaX GitHub contribution graph" />
 
 <br/><br/>
 
