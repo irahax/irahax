@@ -1,30 +1,11 @@
 <div align="center">
 
-<img src="assets/irahax-banner-1280x720.jpg" width="100%" alt="IrahaX — personal banner" />
+<img src="assets/irahax-banner-1280x720.jpg" width="100%" alt="IrahaX banner" />
 
 <br/>
 
-<sub>INDEPENDENT SYSTEMS · LINUX · SOFTWARE</sub>
-
-<h1>IrahaX</h1>
-
-<p><strong>Building systems. Understanding what runs beneath them.</strong><br/>
-<sub>Patience is a virtue.</sub></p>
-
-<p>
-  <a href="https://github.com/irahax"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://irahax.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/irahax/percent-linux"><img src="https://img.shields.io/badge/PERCENT_LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Percent Linux" /></a>
-</p>
-
-<p>
-  <a href="#about">About</a> ·
-  <a href="#selected-work">Selected work</a> ·
-  <a href="#more-projects">More projects</a> ·
-  <a href="#technology">Technology</a> ·
-  <a href="#open-source">Open source</a> ·
-  <a href="#activity">Activity</a>
-</p>
+<a href="https://github.com/irahax"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/irahax/percent-linux"><img src="https://img.shields.io/badge/PERCENT_LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Percent Linux" /></a>
 
 </div>
 
@@ -32,7 +13,7 @@
 
 <div align="center">
 
-## <img src="https://api.iconify.design/lucide/user-round.svg?color=%23A51D32" width="19" align="absmiddle" alt="" /> About
+## ♙ About me
 
 </div>
 
@@ -40,17 +21,19 @@
 <tr>
 <td width="68%" valign="top">
 
-I'm **IrahaX**, a student focused on systems engineering, Linux, and software development.
+Hello! I'm **IrahaX**, a student interested in systems engineering, Linux, and software development.
 
-I like understanding how things work beneath the interface: how a machine boots, how an operating system is assembled, how packages are installed, and how software components fit together.
-
-Most of my work revolves around turning those questions into practical projects. I build small tools, explore system architecture, and develop the pieces of a Linux ecosystem under the **Percent** name.
+I enjoy learning how operating systems work, exploring low-level concepts, and turning ideas into practical projects. My current focus includes Linux internals, init systems, desktop environments, and system software.
 
 <br/>
 
-**Current areas of focus**
+<div align="center">
 
-Operating systems · Linux internals · Systems programming · Package management · Desktop environments · Developer tools
+**Currently exploring**
+
+Operating Systems · Linux Internals · Init Systems · System Software
+
+</div>
 
 </td>
 <td width="32%" align="center" valign="middle">
@@ -65,25 +48,52 @@ Operating systems · Linux internals · Systems programming · Package managemen
 
 <div align="center">
 
-## <img src="https://api.iconify.design/lucide/focus.svg?color=%23A51D32" width="19" align="absmiddle" alt="" /> Current direction
+## ⌘ Current focus
 
 </div>
 
-| Area | What I'm exploring |
-|:--|:--|
-| **Systems** | Boot process, operating-system structure, init systems, and Linux internals |
-| **Distribution engineering** | Debian-based system assembly, reproducible root filesystems, and release design |
-| **Package management** | Version selection, APT integration, package metadata, and repository boundaries |
-| **Desktop Linux** | Wayland, Hyprland, Quickshell, and cohesive desktop experiences |
-| **Developer tools** | Terminal applications, automation, release monitoring, and project infrastructure |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Systems engineering**
+
+Understanding the layers beneath a Linux system: boot, init, services, package management, filesystems, and system architecture.
+
+</td>
+<td width="50%" valign="top">
+
+**Linux distribution development**
+
+Building Percent Linux on a Debian foundation, with its own system identity, package ecosystem, desktop layer, and development tools.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Desktop environments**
+
+Exploring Wayland, Hyprland, Quickshell, desktop components, theming, and the relationship between the shell and the underlying system.
+
+</td>
+<td width="50%" valign="top">
+
+**Developer tools**
+
+Creating terminal applications and practical utilities with Rust, Go, Python, and shell scripting.
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-## <img src="https://api.iconify.design/lucide/layers-3.svg?color=%23A51D32" width="19" align="absmiddle" alt="" /> Selected work
+## ▣ Featured projects
 
-<sub>A closer look at the projects receiving most of my attention.</sub>
+<sub>Projects across operating systems, system software, and the Linux desktop.</sub>
 
 </div>
 
@@ -92,98 +102,65 @@ Operating systems · Linux internals · Systems programming · Package managemen
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/irahax/percent-linux">Percent Linux</a></h3>
-<sub>OPERATING SYSTEM · DEBIAN 13</sub>
 
-A Debian-based Linux distribution project, built around a distinct system identity and a modular package ecosystem.
+<img src="https://img.shields.io/badge/DEBIAN-13-000000?style=flat-square&logo=debian&logoColor=white" alt="Debian 13" />
+<img src="https://img.shields.io/badge/STATUS-BOOTSTRAP-000000?style=flat-square" alt="Bootstrap stage" />
 
-**Current milestone:** Astraea 0.1 — a reproducible Debian root-filesystem bootstrap with Percent identity and build tooling.
+A Debian-based Linux distribution project. Its current Astraea 0.1 milestone focuses on a reproducible Debian root filesystem, Percent system identity, package metadata, and build tooling.
 
-<img src="https://img.shields.io/badge/STATUS-BOOTSTRAP%20DEVELOPMENT-A51D32?style=flat-square" alt="Bootstrap development" />
-
-<sub><a href="https://github.com/irahax/percent-linux/tree/main/docs">Documentation</a> · <a href="https://github.com/irahax/percent-linux">Repository</a></sub>
+<a href="https://github.com/irahax/percent-linux/tree/main/docs">Documentation</a> · <a href="https://github.com/irahax/percent-linux">Repository</a>
 
 </td>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/irahax/Aqua">Aqua</a></h3>
-<sub>PACKAGE MANAGEMENT · RUST</sub>
 
-A version-aware package-management frontend for Percent Linux and Debian-based systems.
+<img src="https://img.shields.io/badge/RUST-2024-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust 2024" />
+<img src="https://img.shields.io/badge/APT- DPKG-000000?style=flat-square" alt="APT and dpkg" />
 
-Aqua adds deliberate package-version and release-channel selection while leaving dependency resolution and package transactions to APT and dpkg.
+A version-aware package-management frontend for Percent Linux and Debian-based systems. It adds package version discovery and release-channel selection while keeping dependency resolution and transactions with APT and dpkg.
 
-<img src="https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-A51D32?style=flat-square" alt="Active development" />
-
-<sub><a href="https://github.com/irahax/Aqua/tree/main/docs">Design notes</a> · <a href="https://github.com/irahax/Aqua">Repository</a></sub>
+<a href="https://github.com/irahax/Aqua/tree/main/docs">Documentation</a> · <a href="https://github.com/irahax/Aqua">Repository</a>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<h3><a href="https://github.com/irahax/percent-shell">Percent Shell</a></h3>
-<sub>LINUX DESKTOP · QUICKSHELL</sub>
-
-A Quickshell-based desktop layer for Percent Linux. Its direction includes a responsive bar, an expandable island, desktop widgets, panels, and a shared visual system.
-
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-A51D32?style=flat-square" alt="In development" />
-
-<sub><a href="https://github.com/irahax/percent-shell">Repository</a></sub>
-
-</td>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/irahax/INTIUM">INTIUM</a></h3>
-<sub>SYSTEM SOFTWARE · RUST</sub>
 
-An experimental initialization and runtime-management foundation for Linux.
+<img src="https://img.shields.io/badge/RUST-STABLE-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-000000?style=flat-square" alt="Experimental" />
 
-The current work focuses on unit parsing, validation, dependency planning, state transitions, event handling, and deterministic simulation.
+An experimental Linux initialization and runtime-management foundation. Current work includes unit parsing, validation, dependency planning, state transitions, event handling, and deterministic simulation.
 
-<img src="https://img.shields.io/badge/STATUS-EXPERIMENTAL-A51D32?style=flat-square" alt="Experimental" />
+<a href="https://github.com/irahax/INTIUM/blob/main/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/irahax/INTIUM">Repository</a>
 
-<sub><a href="https://github.com/irahax/INTIUM/blob/main/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/irahax/INTIUM">Repository</a></sub>
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/irahax/percent-shell">Percent Shell</a></h3>
+
+<img src="https://img.shields.io/badge/QUICKSHELL-0.3-000000?style=flat-square" alt="Quickshell" />
+<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-000000?style=flat-square" alt="In development" />
+
+A Quickshell-based desktop layer for Percent Linux, bringing together a responsive bar, expandable island, desktop widgets, panels, and a shared visual system.
+
+<a href="https://github.com/irahax/percent-shell">Repository</a>
 
 </td>
 </tr>
 </table>
 
-<sub>Project scope is described by each repository's current implementation. Percent Linux is not yet a bootable ISO, and INTIUM is not a production init system or a PID 1 replacement.</sub>
+<sub>Project status is intentionally specific: Percent Linux is currently a root-filesystem bootstrap, and INTIUM is experimental software—not a production init system or a PID 1 replacement.</sub>
 
 ---
 
 <div align="center">
 
-## <img src="https://api.iconify.design/lucide/workflow.svg?color=%23A51D32" width="19" align="absmiddle" alt="" /> The Percent ecosystem
+## ◫ More projects
 
-<sub>Separate tools, designed to work toward one coherent Linux environment.</sub>
-
-</div>
-
-```text
-                         PERCENT LINUX
-                    Debian-based system layer
-                              |
-          +-------------------+-------------------+
-          |                   |                   |
-        AQUA             PERCENT SHELL            PUR
-   Package workflows     Desktop layer      Community recipes
-          |                   |                   |
-          +-------------------+-------------------+
-                              |
-                             PRW
-                      Release monitoring
-```
-
-**The idea:** keep the system foundation, desktop experience, package workflows, and community recipes distinct. Each component has its own scope and implementation status.
-
----
-
-<div align="center">
-
-## <img src="https://api.iconify.design/lucide/folder-kanban.svg?color=%23A51D32" width="19" align="absmiddle" alt="" /> More projects
-
-<sub>Tools, experiments, and product concepts from my workspace.</sub>
+<sub>Additional tools, infrastructure, and product experiments.</sub>
 
 </div>
 
@@ -191,36 +168,40 @@ The current work focuses on unit parsing, validation, dependency planning, state
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/irahax/Percent-User-Repo">Percent User Repository (PUR)</a></h3>
-<sub>PACKAGE ECOSYSTEM · PYTHON · JSON</sub>
+**<a href="https://github.com/irahax/Percent-User-Repo">Percent User Repository (PUR)</a>**
 
-A community recipe repository for Percent Linux. It currently includes recipe metadata, a JSON schema, a local validator, and CI validation. Package recipes and a production build pipeline are not published yet.
+A community recipe repository for Percent Linux. Includes recipe metadata, a JSON schema, a local validator, and GitHub Actions validation.
+
+<sub>Python · JSON · GitHub Actions</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/irahax/PRW">PRW — Percent Release Watcher</a></h3>
-<sub>DEVELOPER TOOL · GO · BUBBLE TEA</sub>
+**<a href="https://github.com/irahax/PRW">PRW — Percent Release Watcher</a>**
 
-A terminal-first release monitor for checking the latest stable GitHub releases across configured repositories. Supports an interactive interface and plain-text or JSON output.
+A terminal-first release monitor for checking stable GitHub releases across configured repositories, with interactive, plain-text, and JSON output.
+
+<sub>Go · Bubble Tea · Lip Gloss</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/irahax/Prism">Perism Browser</a></h3>
-<sub>BROWSER ENGINEERING · CHROMIUM · CEF</sub>
+**<a href="https://github.com/irahax/Prism">Perism Browser</a>**
 
-A browser project in early architecture and prototype planning, focused on a customizable interface, practical privacy controls, and a Linux-first development path.
+A Chromium-based browser concept focused on a customizable interface, practical privacy controls, and a cross-platform architecture. Currently in early architecture and prototype planning.
+
+<sub>Chromium · CEF · Browser architecture</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<h3><a href="https://irahax.github.io">IrahaX Portfolio</a></h3>
-<sub>WEB · HTML · CSS · JAVASCRIPT</sub>
+**<a href="https://github.com/irahax/irahax.github.io">IrahaX Website</a>**
 
-A self-contained editorial portfolio. Its visual language uses black and off-white, ordered dithering, poster-like typography, and a contour-tracking accent.
+A self-contained editorial portfolio built with plain HTML, CSS, and JavaScript. Uses ordered dithering, poster-style typography, and a contour-tracking visual accent.
+
+<sub>HTML · CSS · JavaScript</sub>
 
 </td>
 </tr>
@@ -230,61 +211,113 @@ A self-contained editorial portfolio. Its visual language uses black and off-whi
 
 <div align="center">
 
-## <img src="https://api.iconify.design/lucide/code-2.svg?color=%23A51D32" width="19" align="absmiddle" alt="" /> Technology
+## ⛓ Percent ecosystem
+
+<sub>A set of independent components being developed around one Linux distribution.</sub>
 
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="25%">
 
-**Languages & scripting**
+**Percent Linux**
 
-<p>
-  <img src="https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/GO-000000?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SHELL-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
-  <img src="https://img.shields.io/badge/QML-000000?style=for-the-badge&logo=qt&logoColor=white" alt="QML" />
-</p>
+<sub>System foundation</sub>
 
 </td>
-<td width="50%" valign="top">
+<td align="center" width="25%">
 
-**Systems & platforms**
+**Aqua**
 
-<p>
-  <img src="https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/DEBIAN-000000?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
-  <img src="https://img.shields.io/badge/WAYLAND-000000?style=for-the-badge&logo=wayland&logoColor=white" alt="Wayland" />
-  <img src="https://img.shields.io/badge/HYPRLAND-000000?style=for-the-badge&logo=hyprland&logoColor=white" alt="Hyprland" />
-  <img src="https://img.shields.io/badge/QUICKSHELL-000000?style=for-the-badge&logo=qt&logoColor=white" alt="Quickshell" />
-</p>
+<sub>Package workflows</sub>
+
+</td>
+<td align="center" width="25%">
+
+**Percent Shell**
+
+<sub>Desktop layer</sub>
+
+</td>
+<td align="center" width="25%">
+
+**PUR**
+
+<sub>Community recipes</sub>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="4" align="center">
 
-**Developer tooling**
-
-<p>
-  <img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GITHUB_ACTIONS-000000?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/CARGO-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Cargo" />
-</p>
+**PRW** — release monitoring across the ecosystem
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
 
-**Frameworks & interfaces**
+The goal is to keep the system foundation, package workflows, desktop experience, and community recipes as distinct components with clear responsibilities.
 
-<p>
-  <img src="https://img.shields.io/badge/BUBBLE_TEA-000000?style=for-the-badge" alt="Bubble Tea" />
-  <img src="https://img.shields.io/badge/LIP_GLOSS-000000?style=for-the-badge" alt="Lip Gloss" />
-  <img src="https://img.shields.io/badge/APT_/_DPKG-000000?style=for-the-badge&logo=debian&logoColor=white" alt="APT and dpkg" />
-</p>
+---
+
+<div align="center">
+
+## ⚙ Technologies
+
+</div>
+
+<div align="center">
+
+**Operating systems & platforms**
+
+<img src="https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+<img src="https://img.shields.io/badge/DEBIAN-000000?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
+<img src="https://img.shields.io/badge/WAYLAND-000000?style=for-the-badge&logo=wayland&logoColor=white" alt="Wayland" />
+<img src="https://img.shields.io/badge/XORG-000000?style=for-the-badge&logo=xdotorg&logoColor=white" alt="X.Org" />
+<img src="https://img.shields.io/badge/HYPRLAND-000000?style=for-the-badge&logo=hyprland&logoColor=white" alt="Hyprland" />
+
+<br/><br/>
+
+**Languages**
+
+<img src="https://img.shields.io/badge/GO-000000?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/SHELL-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
+
+<br/><br/>
+
+**Tools & frameworks**
+
+<img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/QUICKSHELL-000000?style=for-the-badge&logo=qt&logoColor=white" alt="Quickshell" />
+<img src="https://img.shields.io/badge/BUBBLE_TEA-000000?style=for-the-badge" alt="Bubble Tea" />
+<img src="https://img.shields.io/badge/LIP_GLOSS-000000?style=for-the-badge" alt="Lip Gloss" />
+<img src="https://img.shields.io/badge/APT_&_DPKG-000000?style=for-the-badge&logo=debian&logoColor=white" alt="APT and dpkg" />
+
+</div>
+
+---
+
+<div align="center">
+
+## ◈ Open source contributions
+
+</div>
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+**<a href="https://github.com/github/advisory-database/pull/13346">GitHub Advisory Database — PR #13346</a>**
+
+Clarifies the affected Go HTML package in a security advisory, corrects its description, and adds an upstream vulnerability database reference.
+
+<img src="https://img.shields.io/badge/PULL_REQUEST-OPEN-000000?style=flat-square&logo=github&logoColor=white" alt="Open pull request" />
+
+<sub>Submitted to the GitHub Advisory Database. The pull request is open and has not been merged.</sub>
 
 </td>
 </tr>
@@ -294,48 +327,31 @@ A self-contained editorial portfolio. Its visual language uses black and off-whi
 
 <div align="center">
 
-## <img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%23A51D32" width="19" align="absmiddle" alt="" /> Open source
-
-</div>
-
-I also contribute outside my own repositories.
-
-**GitHub Advisory Database** — [PR #13346](https://github.com/github/advisory-database/pull/13346)
-
-A contribution clarifying the affected Go HTML package in a security advisory, correcting its description, and adding an upstream vulnerability reference. The pull request is currently open and under review; it has not been merged.
-
----
-
-<div align="center">
-
-## <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%23A51D32" width="19" align="absmiddle" alt="" /> Activity
-
-<sub>A snapshot of my public GitHub activity.</sub>
-
-</div>
-
-<div align="center">
+## ▥ Statistics
 
 <table>
 <tr>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=irahax&show_icons=true&hide_border=false&bg_color=000000&title_color=FFFFFF&icon_color=A51D32&text_color=FFFFFF&border_color=30363d" height="180" alt="IrahaX GitHub statistics" />
+<td>
+<img src="https://github-readme-stats.vercel.app/api?username=irahax&show_icons=true&hide_border=false&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&border_color=30363d" height="175" alt="IrahaX GitHub statistics" />
 </td>
-<td width="50%">
-<img src="https://streak-stats.demolab.com?user=irahax&hide_border=false&background=000000&ring=A51D32&fire=A51D32&currStreakLabel=FFFFFF&sideLabels=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777&border=30363d" height="180" alt="IrahaX contribution streak" />
-</td>
-</tr>
-<tr>
-<td colspan="2">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=irahax&layout=compact&langs_count=8&hide_border=false&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&border_color=30363d" width="55%" alt="Most used programming languages" />
+<td>
+<img src="https://streak-stats.demolab.com?user=irahax&hide_border=false&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA&border=30363d" height="175" alt="IrahaX contribution streak" />
 </td>
 </tr>
 </table>
 
 <br/>
 
-<a href="https://github.com/irahax">
-<img src="https://github.pumbas.net/api/contributions/irahax?colour=FFFFFF&bgColour=000000&dotColour=A51D32&days=90" width="100%" alt="IrahaX GitHub contribution graph" />
+**Most used languages**
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=irahax&layout=compact&hide_border=false&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&border_color=30363d" height="150" alt="IrahaX most used languages" />
+
+<br/><br/>
+
+**Contribution activity**
+
+<a href="https://github.com/irahax#gh-dark-mode-only">
+<img src="https://github.pumbas.net/api/contributions/irahax?colour=FFFFFF&amp;bgColour=000000&amp;dotColour=FFFFFF&amp;days=90" width="100%" alt="IrahaX GitHub contribution graph" />
 </a>
 
 </div>
@@ -344,7 +360,7 @@ A contribution clarifying the affected Go HTML package in a security advisory, c
 
 <div align="center">
 
-## <img src="https://api.iconify.design/lucide/fingerprint.svg?color=%23A51D32" width="19" align="absmiddle" alt="" /> Elsewhere
+## ↗ Elsewhere
 
 <a href="https://github.com/irahax">GitHub</a>
 &nbsp;·&nbsp;
@@ -354,8 +370,6 @@ A contribution clarifying the affected Go HTML package in a security advisory, c
 
 <br/><br/>
 
-<strong>PATIENCE IS A VIRTUE.</strong>
-
-<sub>© IrahaX · Designed around systems, built one layer at a time.</sub>
+<strong>PATIENCE IS VIRTUE.</strong>
 
 </div>
