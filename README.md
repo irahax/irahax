@@ -1,27 +1,23 @@
 <div align="center">
 
-<img src="assets/irahax-banner-1280x720.jpg" width="100%" alt="IrahaX banner" />
+<img src="assets/hero.svg" width="100%" alt="IrahaX: systems engineering, Linux, software" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-SYSTEMS_ENGINEERING-000000?style=for-the-badge&labelColor=000000&color=FFFFFF" alt="Focus: systems engineering" />
-<img src="https://img.shields.io/badge/BASE-LINUX-000000?style=for-the-badge&labelColor=000000&color=FFFFFF&logo=linux&logoColor=white" alt="Base: Linux" />
-<img src="https://img.shields.io/badge/MINDSET-PATIENCE-000000?style=for-the-badge&labelColor=000000&color=FFFFFF" alt="Mindset: patience" />
-
-<br/>
-
-<a href="https://github.com/irahax"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/irahax?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_PROJECTS-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="Browse projects" /></a>
 <a href="https://github.com/irahax/percent-linux"><img src="https://img.shields.io/badge/PERCENT_LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Percent Linux" /></a>
 
-</div>
+<br/>
 
----
-
-<div align="center">
-
-## ♙ About Me
+<img src="https://img.shields.io/badge/FOCUS-SYSTEMS_ENGINEERING-000000?style=flat-square&labelColor=000000&color=FFFFFF" alt="Focus: systems engineering" />
+<img src="https://img.shields.io/badge/BASE-LINUX-000000?style=flat-square&labelColor=000000&color=FFFFFF&logo=linux&logoColor=white" alt="Base: Linux" />
+<img src="https://img.shields.io/badge/MINDSET-PATIENCE-000000?style=flat-square&labelColor=000000&color=FFFFFF" alt="Mindset: patience" />
 
 </div>
+
+<br/>
+
+<div align="center"><img src="assets/h-about.svg" width="100%" alt="01 About me" /></div>
 
 <table>
 <tr>
@@ -46,66 +42,24 @@ I enjoy learning how operating systems work, exploring low-level concepts and tu
 </tr>
 </table>
 
----
-
-<div align="center">
-
-## ⚙ Tech Stack
-
-**Systems**
-
-<img src="https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-<img src="https://img.shields.io/badge/DEBIAN-000000?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
-<img src="https://img.shields.io/badge/SHELL-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
-
-**Display**
-
-<img src="https://img.shields.io/badge/WAYLAND-000000?style=for-the-badge&logo=wayland&logoColor=white" alt="Wayland" />
-<img src="https://img.shields.io/badge/XORG-000000?style=for-the-badge&logo=xdotorg&logoColor=white" alt="X.Org" />
-<img src="https://img.shields.io/badge/HYPRLAND-000000?style=for-the-badge&logo=hyprland&logoColor=white" alt="Hyprland" />
-
-**Languages**
-
-<img src="https://img.shields.io/badge/GO-000000?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-<img src="https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-
-**Workflow**
-
-<img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-
-</div>
-
-<details>
-<summary><b>✦ Technical foundations</b></summary>
-
 <br/>
 
-`Operating Systems` · `Linux Internals` · `Init Systems` · `Desktop Environments` · `Display Servers` · `Compositors` · `System Software` · `Command Line`
-
-</details>
-
----
-
-<div align="center">
-
-## ▤ Featured Projects
+<div align="center"><img src="assets/h-projects.svg" width="100%" alt="02 Featured projects" /></div>
 
 <table>
 <tr>
-<td>
+<td width="50%">
 <a href="https://github.com/irahax/percent-linux"><img src="assets/card-percent-linux.svg" width="100%" alt="percent-linux" /></a>
 </td>
-<td>
+<td width="50%">
 <a href="https://github.com/irahax/percent-shell"><img src="assets/card-percent-shell.svg" width="100%" alt="percent-shell" /></a>
 </td>
 </tr>
 <tr>
-<td>
+<td width="50%">
 <a href="https://github.com/irahax/Aqua"><img src="assets/card-aqua.svg" width="100%" alt="Aqua" /></a>
 </td>
-<td>
+<td width="50%">
 <a href="https://github.com/irahax/Prism"><img src="assets/card-prism.svg" width="100%" alt="Prism" /></a>
 </td>
 </tr>
@@ -113,19 +67,38 @@ I enjoy learning how operating systems work, exploring low-level concepts and tu
 
 <br/>
 
-<sub>More on the organization page:</sub>
-<a href="https://github.com/irahax/PRW"><img src="https://img.shields.io/badge/PRW-000000?style=flat-square&logo=github&logoColor=white" alt="PRW" /></a>
-<a href="https://github.com/irahax/INTIUM"><img src="https://img.shields.io/badge/INTIUM-000000?style=flat-square&logo=github&logoColor=white" alt="INTIUM" /></a>
-<a href="https://github.com/irahax/Percent-User-Repo"><img src="https://img.shields.io/badge/PERCENT--USER--REPO-000000?style=flat-square&logo=git&logoColor=white" alt="Percent-User-Repo" /></a>
-<a href="https://github.com/irahax/irahax.github.io"><img src="https://img.shields.io/badge/WEBSITE-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Website" /></a>
+<div align="center"><img src="assets/h-more.svg" width="100%" alt="03 More from the workshop" /></div>
 
-</div>
+<table>
+<tr>
+<td width="50%">
+<a href="https://github.com/irahax/PRW"><img src="assets/mini-prw.svg" width="100%" alt="PRW" /></a>
+</td>
+<td width="50%">
+<a href="https://github.com/irahax/INTIUM"><img src="assets/mini-intium.svg" width="100%" alt="INTIUM" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/irahax/Percent-User-Repo"><img src="assets/mini-percent-user-repo.svg" width="100%" alt="Percent-User-Repo" /></a>
+</td>
+<td width="50%">
+<a href="https://github.com/irahax/irahax.github.io"><img src="assets/mini-irahax.github.io.svg" width="100%" alt="irahax.github.io" /></a>
+</td>
+</tr>
+</table>
 
----
+<br/>
+
+<div align="center"><img src="assets/h-toolbox.svg" width="100%" alt="04 Toolbox" /></div>
+
+<div align="center"><img src="assets/toolbox.svg" width="100%" alt="Linux, Debian, Shell, Wayland, X.Org, Hyprland, Go, Rust, Python, Git, GitHub" /></div>
+
+<br/>
+
+<div align="center"><img src="assets/h-activity.svg" width="100%" alt="05 Activity" /></div>
 
 <div align="center">
-
-## ▥ Statistics
 
 <table>
 <tr>
@@ -138,18 +111,12 @@ I enjoy learning how operating systems work, exploring low-level concepts and tu
 </tr>
 </table>
 
-</div>
-
----
-
-<div align="center">
-
-## ◌ Contribution
-
 <img src="assets/contribution-graph.svg" width="100%" alt="IrahaX GitHub contribution graph" />
 
-<br/><br/>
-
-> **PATIENCE IS VIRTUE.**
+<img src="https://raw.githubusercontent.com/irahax/irahax/output/snake.svg" width="100%" alt="Contribution snake animation" />
 
 </div>
+
+<br/>
+
+<div align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for stopping by. Patience is virtue." /></div>
