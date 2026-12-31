@@ -2,100 +2,130 @@
 
 <img src="assets/irahax-banner-1280x720.jpg" width="100%" alt="IrahaX banner" />
 
-<h1>IrahaX</h1>
+<br/>
 
-<p><strong>Systems engineering, Linux internals and system software.</strong></p>
+<img src="https://img.shields.io/badge/FOCUS-SYSTEMS_ENGINEERING-000000?style=for-the-badge&labelColor=000000&color=FFFFFF" alt="Focus: systems engineering" />
+<img src="https://img.shields.io/badge/BASE-LINUX-000000?style=for-the-badge&labelColor=000000&color=FFFFFF&logo=linux&logoColor=white" alt="Base: Linux" />
+<img src="https://img.shields.io/badge/MINDSET-PATIENCE-000000?style=for-the-badge&labelColor=000000&color=FFFFFF" alt="Mindset: patience" />
+
+<br/>
 
 <a href="https://github.com/irahax"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://github.com/irahax/percent-linux"><img src="https://img.shields.io/badge/PERCENT_LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Percent Linux" /></a>
-
-<br/><br/>
-
-<a href="#about">About</a> ·
-<a href="#focus">Focus</a> ·
-<a href="#projects">Projects</a> ·
-<a href="#stack">Stack</a> ·
-<a href="#statistics">Statistics</a>
 
 </div>
 
 ---
 
-## About
+<div align="center">
+
+## ♙ About Me
+
+</div>
 
 <table>
 <tr>
-<td width="68%" valign="top">
-
-Hello! I'm **IrahaX**, a student interested in systems engineering, Linux and software development.
-
-I enjoy learning how operating systems work, exploring low-level concepts and turning ideas into practical projects.
-
-</td>
 <td width="32%" align="center" valign="middle">
 
 <img src="assets/astronaut.jpg" width="100%" alt="Astronaut floating in space" />
 
 </td>
+<td width="68%" valign="top">
+
+Hello! I'm **IrahaX**, a student interested in **systems engineering, Linux and software development**.
+
+I enjoy learning how operating systems work, exploring low-level concepts and turning ideas into practical projects, one small piece at a time.
+
+<br/>
+
+**Currently exploring**
+
+`Operating Systems` · `Linux Internals` · `Init Systems` · `Desktop Environments` · `System Software`
+
+</td>
 </tr>
 </table>
 
-## Focus
-
-- **Operating systems**: how they boot, schedule, isolate and talk to hardware.
-- **Linux internals**: the kernel, userspace and everything between them.
-- **Init systems**: what starts a system and keeps it running.
-- **Desktop environments**: compositors, display servers and the shell around them.
-- **System software**: small, practical tools built close to the machine.
-
-## Projects
+---
 
 <div align="center">
 
-<a href="https://github.com/irahax/percent-linux"><img src="https://img.shields.io/badge/PERCENT--LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="percent-linux" /></a>
-<a href="https://github.com/irahax/percent-shell"><img src="https://img.shields.io/badge/PERCENT--SHELL-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="percent-shell" /></a>
-<a href="https://github.com/irahax/Percent-User-Repo"><img src="https://img.shields.io/badge/PERCENT--USER--REPO-000000?style=for-the-badge&logo=git&logoColor=white" alt="Percent-User-Repo" /></a>
-<a href="https://github.com/irahax/Aqua"><img src="https://img.shields.io/badge/AQUA-000000?style=for-the-badge&logo=github&logoColor=white" alt="Aqua" /></a>
-<a href="https://github.com/irahax/Prism"><img src="https://img.shields.io/badge/PRISM-000000?style=for-the-badge&logo=github&logoColor=white" alt="Prism" /></a>
-<a href="https://github.com/irahax/PRW"><img src="https://img.shields.io/badge/PRW-000000?style=for-the-badge&logo=github&logoColor=white" alt="PRW" /></a>
-<a href="https://github.com/irahax/INTIUM"><img src="https://img.shields.io/badge/INTIUM-000000?style=for-the-badge&logo=github&logoColor=white" alt="INTIUM" /></a>
-<a href="https://github.com/irahax/irahax.github.io"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" /></a>
+## ⚙ Tech Stack
 
-</div>
-
-## Stack
-
-<div align="center">
+**Systems**
 
 <img src="https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
 <img src="https://img.shields.io/badge/DEBIAN-000000?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
+<img src="https://img.shields.io/badge/SHELL-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
+
+**Display**
+
 <img src="https://img.shields.io/badge/WAYLAND-000000?style=for-the-badge&logo=wayland&logoColor=white" alt="Wayland" />
 <img src="https://img.shields.io/badge/XORG-000000?style=for-the-badge&logo=xdotorg&logoColor=white" alt="X.Org" />
 <img src="https://img.shields.io/badge/HYPRLAND-000000?style=for-the-badge&logo=hyprland&logoColor=white" alt="Hyprland" />
-<img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+
+**Languages**
+
 <img src="https://img.shields.io/badge/GO-000000?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
 <img src="https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
 <img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SHELL-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
+
+**Workflow**
+
+<img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
 
 <details>
-<summary><b>How the stack fits together</b></summary>
+<summary><b>✦ Technical foundations</b></summary>
 
-| Layer | Tools |
-|---|---|
-| System | Linux, Debian |
-| Display | Wayland, X.Org, Hyprland |
-| Languages | Go, Rust, Python, Shell |
-| Workflow | Git, GitHub |
+<br/>
+
+`Operating Systems` · `Linux Internals` · `Init Systems` · `Desktop Environments` · `Display Servers` · `Compositors` · `System Software` · `Command Line`
 
 </details>
 
-## Statistics
+---
 
 <div align="center">
+
+## ▤ Featured Projects
+
+<table>
+<tr>
+<td>
+<a href="https://github.com/irahax/percent-linux"><img src="assets/card-percent-linux.svg" width="100%" alt="percent-linux" /></a>
+</td>
+<td>
+<a href="https://github.com/irahax/percent-shell"><img src="assets/card-percent-shell.svg" width="100%" alt="percent-shell" /></a>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://github.com/irahax/Aqua"><img src="assets/card-aqua.svg" width="100%" alt="Aqua" /></a>
+</td>
+<td>
+<a href="https://github.com/irahax/Prism"><img src="assets/card-prism.svg" width="100%" alt="Prism" /></a>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<sub>More on the organization page:</sub>
+<a href="https://github.com/irahax/PRW"><img src="https://img.shields.io/badge/PRW-000000?style=flat-square&logo=github&logoColor=white" alt="PRW" /></a>
+<a href="https://github.com/irahax/INTIUM"><img src="https://img.shields.io/badge/INTIUM-000000?style=flat-square&logo=github&logoColor=white" alt="INTIUM" /></a>
+<a href="https://github.com/irahax/Percent-User-Repo"><img src="https://img.shields.io/badge/PERCENT--USER--REPO-000000?style=flat-square&logo=git&logoColor=white" alt="Percent-User-Repo" /></a>
+<a href="https://github.com/irahax/irahax.github.io"><img src="https://img.shields.io/badge/WEBSITE-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Website" /></a>
+
+</div>
+
+---
+
+<div align="center">
+
+## ▥ Statistics
 
 <table>
 <tr>
@@ -108,18 +138,20 @@ I enjoy learning how operating systems work, exploring low-level concepts and tu
 </tr>
 </table>
 
-<br/>
-
-<a href="https://github.com/irahax#gh-dark-mode-only">
-<img src="https://github.pumbas.net/api/contributions/irahax?colour=FFFFFF&amp;bgColour=000000&amp;dotColour=FFFFFF&amp;days=90" width="100%" alt="IrahaX GitHub contribution graph" />
-</a>
-
 </div>
 
 ---
 
 <div align="center">
 
-<strong>PATIENCE IS VIRTUE.</strong>
+## ◌ Contribution
+
+<a href="https://github.com/irahax#gh-dark-mode-only">
+<img src="https://github.pumbas.net/api/contributions/irahax?colour=FFFFFF&amp;bgColour=000000&amp;dotColour=FFFFFF&amp;days=90" width="100%" alt="IrahaX GitHub contribution graph" />
+</a>
+
+<br/><br/>
+
+> **PATIENCE IS VIRTUE.**
 
 </div>
